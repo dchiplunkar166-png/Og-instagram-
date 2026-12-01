@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">OG Instagram</string>
+    <string name="app_short_name">OG</string>
+    <string name="tagline">Share moments, stories &amp; reels in pure style</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_reels">Reels</string>
+    <string name="nav_profile">Profile</string>
+    <string name="ai_firebase_notice">AI previews use local sample responses because Firebase is not connected.</string>
+    <string name="empty_feed_title">No posts yet</string>
+    <string name="empty_feed_subtitle">Follow creators or create your first post to fill your feed.</string>
+    <string name="error_retry">Retry</string>
+</resources>

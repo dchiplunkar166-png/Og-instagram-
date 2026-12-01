@@ -1,0 +1,6 @@
+{
+  "name": "OG Instagram",
+  "description": "Social photo and short-video sharing platform with Instagram-style feed, Stories, Reels, messaging, Profile Studio, Notes, Creator Dashboard, and AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
