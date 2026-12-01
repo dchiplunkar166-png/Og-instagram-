@@ -72,7 +72,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('debug-v1.0-{0}', github.run_number) }}
-          name: OG Instagram Debug APK (${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || format('Build #{0}', github.run_number) }})
+          name: OG Instagram Debug APK
           files: app/build/outputs/apk/debug/og-instagram-debug.apk
           generate_release_notes: true
           prerelease: false
